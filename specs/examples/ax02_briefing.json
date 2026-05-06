@@ -1,0 +1,17 @@
+{
+  "name": "ax02-briefing",
+  "url": "http://localhost:8502",
+  "settle_ms": 2000,
+  "expectations": [
+    {"kind": "expect_status", "code": 200},
+    {"kind": "expect_title", "needle": "AX02"},
+    {"kind": "expect_text", "needle": "Direct OH"},
+    {"kind": "expect_text", "needle": "Period OH"},
+    {"kind": "expect_text", "needle": "Factory Total"},
+    {"kind": "expect_text", "needle": "$32.55M"},
+    {"kind": "expect_text", "needle": "$26.80M"},
+    {"kind": "expect_text", "needle": "$60.35M"},
+    {"kind": "expect_text", "needle": "down vs SL26"},
+    {"kind": "expect_no_console_errors", "ignore_substrings": ["use_container_width"]}
+  ]
+}

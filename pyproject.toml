@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "visual-verifier"
+version = "0.1.0"
+description = "Agent-callable web page verification with Playwright. The fix for 'agent claims it works but didn't actually look.'"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "playwright>=1.40",
+]
+authors = [{name = "kjhholt-alt"}]
+license = {text = "MIT"}
+
+[project.scripts]
+visual-verifier = "visual_verifier.cli:main"
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[tool.setuptools.packages.find]
+include = ["visual_verifier*"]
